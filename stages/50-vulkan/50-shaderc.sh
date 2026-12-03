@@ -11,7 +11,7 @@ echo "Download shaderc..."
 mkdir -p shaderc/third_party/{glslang,spirv-headers,spirv-tools}
 
 # renovate: depName=https://github.com/google/shaderc.git branch=known-good
-_commit='345fa970e9c9406c3990344732a8d0cff231ff7a'
+_commit='c4c0e3283f08a6b5706c8dc4372fbab2c20092eb'
 
 # All the version for the main package and third-party deps must match what is here:
 while IFS=' = ' read -r repo commit; do
