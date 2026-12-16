@@ -12,7 +12,7 @@ echo "Download pciaccess..."
 mkdir -p pciaccess
 
 # renovate: datasource=gitlab-tags depName=xorg/lib/libpciaccess registryUrl=https://gitlab.freedesktop.org
-_tag='0.18.1'
+_tag='0.19.1'
 
 curl_tar "https://xorg.freedesktop.org/releases/individual/lib/libpciaccess-${_tag}.tar.xz" pciaccess 1
 
