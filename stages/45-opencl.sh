@@ -2,7 +2,7 @@
 echo "Download opencl headers..."
 
 # renovate: datasource=github-releases depName=KhronosGroup/OpenCL-ICD-Loader
-_tag='2024.10.24'
+_tag='2026.12.21'
 
 # === OpenCL Headers ===
 
